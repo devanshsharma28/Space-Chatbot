@@ -1,0 +1,7 @@
+langchain-ollama
+python-dotenv
+gradio
+uuid
+faiss-cpu
+langchain_community
+pypdf
